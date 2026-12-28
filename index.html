@@ -47,7 +47,21 @@
     .section-number{font:11px "DM Mono",monospace;color:var(--green);margin-bottom:14px}
     h2{font:600 clamp(34px,4.5vw,55px)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin-bottom:0}
     .section-intro{max-width:330px;color:var(--muted);font-size:14px;line-height:1.6;margin:0}
-    .projects{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+    .projects {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.project {
+  min-height: 380px;
+}
+
+.project.wide {
+  grid-column: 1 / -1;
+  grid-row: auto;
+  min-height: 430px;
+}
     .project{background:#eceee8;border:1px solid var(--line);min-height:350px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
     .project:nth-child(2){background:#e9eee9}
     .project:nth-child(3){background:#eeeae5}
