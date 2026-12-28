@@ -48,13 +48,14 @@
     h2{font:600 clamp(34px,4.5vw,55px)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin-bottom:0}
     .section-intro{max-width:330px;color:var(--muted);font-size:14px;line-height:1.6;margin:0}
     .projects {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: 1fr;
 }
 
-.project {
+.project,
+.project.wide {
   min-height: 380px;
+  grid-column: auto;
+  grid-row: auto;
 }
 
 .project.wide {
@@ -175,57 +176,99 @@
     <div class="marquee"><span>DESIGN VISUAL</span><b>✳</b><span>INTERFACES DIGITAIS</span><b>✳</b><span>WEB DESIGN</span><b>✳</b><span>TECNOLOGIA CRIATIVA</span><b>✳</b><span>DESIGN VISUAL</span></div>
 
     <section id="projetos">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="section-number">01 / TRABALHOS</div><h2>Projetos em destaque<span style="color:var(--green)">.</span></h2></div>
-          <p class="section-intro">Uma seleção de projetos e experimentos que mostram diferentes lados do meu processo criativo.</p>
-        </div>
-        <div class="projects">
-          <article class="project wide">
-            <div class="project-top"><span class="tag">Produto digital · Projeto autoral</span><span class="project-index">01 — 04</span></div>
-            <div class="art flow-art">
-              <div><div class="flow-brand">fluxo<span>.</span></div><div class="flow-sub">ORGANIZAÇÃO FINANCEIRA</div></div>
-              <div class="flow-panel">
-                <div class="flow-stat"><small>RECEITAS</small><strong>R$ 4.250</strong></div>
-                <div class="flow-stat"><small>DESPESAS</small><strong>R$ 2.180</strong></div>
-                <div class="flow-stat"><small>SALDO</small><strong>R$ 2.070</strong></div>
-                <div class="flow-stat"><small>CONTROLE</small><strong>+ claro</strong></div>
-              </div>
-              <div class="flow-sub">INTERFACE · DESENVOLVIMENTO · DADOS</div>
-            </div>
-            <div class="project-bottom"><div><h3>Fluxo — Gestão financeira</h3><p>Interface e aplicação web em desenvolvimento.</p></div><span class="arrow">↗</span></div>
-          </article>
-          <article class="project">
-            <div class="project-top"><span class="tag">Design gráfico</span><span class="project-index">02 — 04</span></div>
-            <div class="art poster-art"><div class="poster"><small>ESTUDO VISUAL / 2026</small><strong>FORMA<br>É IDEIA.</strong><small>COMPOSIÇÃO · TIPO · COR</small></div></div>
-            <div class="project-bottom"><div><h3>Composição visual</h3><p>Área para inserir uma arte autoral.</p></div><span class="arrow">↗</span></div>
-          </article>
-          <article class="project">
-            <div class="project-top"><span class="tag">Tipografia & layout</span><span class="project-index">03 — 04</span></div>
-            <div class="art type-art"><div class="type-sample">IDEIAS<span>.</span><br>VISUAIS</div></div>
-            <div class="project-bottom"><div><h3>Explorações gráficas</h3><p>Área para inserir peças e estudos.</p></div><span class="arrow">↗</span></div>
-          </article>
-          <article class="project">
-            <div class="project-top"><span class="tag">Web design</span><span class="project-index">04 — 04</span></div>
-            <div class="art web-art"><div class="web-window"><div class="windowbar"><i></i><i></i><i></i></div><div class="web-content"><small>EXPERIÊNCIA DIGITAL</small><strong>Uma boa ideia merece uma boa presença.</strong><p>Layout, hierarquia e conteúdo trabalhando juntos.</p></div></div></div>
-            <div class="project-bottom"><div><h3>Experiências para web</h3><p>Área para inserir sites e landing pages.</p></div><span class="arrow">↗</span></div>
-          </article>
-        </div>
-      </div>
-    </section>
+      
+<div class="projects">
 
-    <section id="habilidades">
-      <div class="wrap">
-        <div class="section-head">
-          <div><div class="section-number">02 / FERRAMENTAS</div><h2>Meu kit criativo<span style="color:var(--green)">.</span></h2></div>
-          <p class="section-intro">Ferramentas que utilizo para criar, estruturar e colocar projetos digitais no mundo.</p>
-        </div>
-        <div class="skills">
-          <div class="skill-group"><h3>Design & criação gráfica</h3><div class="skill-list"><span class="skill featured">Figma</span><span class="skill">CorelDRAW</span><span class="skill">Adobe Photoshop</span><span class="skill">Canva</span></div></div>
-          <div class="skill-group"><h3>Sites & publicação</h3><div class="skill-list"><span class="skill featured">Framer</span><span class="skill">WordPress</span><span class="skill">Vercel</span></div></div>
-          <div class="skill-group"><h3>Tecnologia complementar</h3><div class="skill-list"><span class="skill">Inteligência artificial</span><span class="skill">Supabase</span><span class="skill">Banco de dados</span><span class="skill">Integrações digitais</span></div></div>
-        </div>
+  <!-- PROJETO 01: ARTES -->
+  <article class="project">
+    <div class="project-top">
+      <span class="tag">Design gráfico</span>
+      <span class="project-index">01</span>
+    </div>
+
+    <div class="art project-image">
+      <img src="assets/artes.jpg" alt="Artes gráficas">
+    </div>
+
+    <div class="project-bottom">
+      <div>
+        <h3>Artes gráficas</h3>
+        <p>Peças, cartazes e composições visuais.</p>
+        <a class="project-file" href="assets/artes.pdf" target="_blank">
+          Ver projeto completo ↗
+        </a>
       </div>
+    </div>
+  </article>
+
+  <!-- PROJETO 02: IDENTIDADE VISUAL -->
+  <article class="project">
+    <div class="project-top">
+      <span class="tag">Identidade visual</span>
+      <span class="project-index">02</span>
+    </div>
+
+    <div class="art project-image">
+      <img src="assets/identidade-visual.jpg" alt="Projeto de identidade visual">
+    </div>
+
+    <div class="project-bottom">
+      <div>
+        <h3>Identidade visual</h3>
+        <p>Marcas, conceitos e sistemas visuais.</p>
+        <a class="project-file" href="assets/identidade-visual.pdf" target="_blank">
+          Ver projeto completo ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- PROJETO 03: WEB DESIGN -->
+  <article class="project">
+    <div class="project-top">
+      <span class="tag">Web design</span>
+      <span class="project-index">03</span>
+    </div>
+
+    <div class="art project-image">
+      <img src="assets/web-design.jpg" alt="Projeto de web design">
+    </div>
+
+    <div class="project-bottom">
+      <div>
+        <h3>Web design</h3>
+        <p>Sites, interfaces e experiências digitais.</p>
+        <a class="project-file" href="assets/web-design.pdf" target="_blank">
+          Ver projeto completo ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+  <!-- PROJETO 04: FLUXO -->
+  <article class="project wide">
+    <div class="project-top">
+      <span class="tag">Produto digital · Projeto autoral</span>
+      <span class="project-index">04</span>
+    </div>
+
+    <div class="art project-image">
+      <img src="assets/fluxo.jpg" alt="Interface do projeto Fluxo">
+    </div>
+
+    <div class="project-bottom">
+      <div>
+        <h3>Fluxo — Gestão financeira</h3>
+        <p>Interface, experiência do usuário e aplicação web.</p>
+        <a class="project-file" href="assets/fluxo.pdf" target="_blank">
+          Conhecer o projeto completo ↗
+        </a>
+      </div>
+    </div>
+  </article>
+
+</div>
+
     </section>
 
     <section id="sobre">
