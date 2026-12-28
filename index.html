@@ -281,6 +281,8 @@ h2 {
   justify-content: center;
 }
 .project-image { overflow: hidden; padding: 12px; }
+.project-image.identity-preview { padding: 0; }
+.project-image.identity-preview img { object-fit: cover; }
 .project-image img {
   width: 100%;
   height: 100%;
@@ -519,7 +521,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 15px; }
               <span class="tag">Identidade visual</span>
               <span class="project-index">01</span>
             </div>
-            <div class="art project-image">
+            <div class="art project-image identity-preview">
               <img src="assets/identidade-visual.jpg" alt="Projeto de identidade visual">
             </div>
             <div class="project-bottom">
