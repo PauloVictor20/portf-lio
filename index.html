@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Paulo Victor — design gráfico, interfaces e experiências digitais." />
+  <meta name="theme-color" content="#f6f6f3" />
+  <title>Paulo Victor — Design & Digital</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+/* PORTFÓLIO PAULO VICTOR — IDENTIDADE CLARA
+   Substitua todo o conteúdo atual da tag <style> por este CSS.
+   Compatível com as classes e imagens do index.html enviado. */
+
+:root {
+  --paper: #f6f6f3;
+  --surface: #ffffff;
+  --surface-soft: #eeefeb;
+  --ink: #17191b;
+  --muted: #686d70;
+  --line: #dedfda;
+  --accent: #bd7138;
+  --accent-soft: #f3e5d8;
+  --white: #fff;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "DM Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: inherit; text-decoration: none; }
+.wrap { width: min(1160px, calc(100% - 48px)); margin: auto; }
+.mono, .eyebrow, .nav a, .project-meta, .tag, .footer-note {
+  font-family: "DM Mono", monospace;
+}
+
+header {
+  height: 78px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid var(--line);
+  background: rgba(246,246,243,.94);
+}
+.nav { display: flex; align-items: center; justify-content: space-between; }
+.brand {
+  font: 800 23px Manrope, sans-serif;
+  letter-spacing: -1.5px;
+}
+.brand span, h1 span { color: var(--accent); }
+.navlinks { display: flex; gap: 28px; align-items: center; }
+.nav a {
+  font-size: 10px;
+  letter-spacing: .1em;
+  color: #50565a;
+  text-transform: uppercase;
+  transition: color .2s ease;
+}
+.nav a:hover { color: var(--accent); }
+.nav .contact-link {
+  border: 1px solid var(--ink);
+  padding: 11px 15px;
+  color: var(--ink);
+}
+.nav .contact-link:hover { background: var(--ink); color: #fff; }
+
+.hero {
+  padding: 90px 0 82px;
+  display: grid;
+  grid-template-columns: 1.2fr .7fr .75fr;
+  gap: 36px;
+  align-items: center;
+  min-height: 570px;
+}
+.hero-content { position: relative; z-index: 1; }
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  display: flex;
+  gap: 11px;
+  align-items: center;
+}
+.eyebrow:before {
+  content: "";
+  width: 28px;
+  height: 2px;
+  background: var(--accent);
+}
+h1, h2, h3, p { margin-top: 0; }
+h1 {
+  font: 800 clamp(54px, 7vw, 94px)/.96 Manrope, sans-serif;
+  letter-spacing: -.075em;
+  margin: 27px 0 22px;
+  max-width: 700px;
+}
+.hero-copy {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 430px;
+  margin-bottom: 26px;
+}
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 17px;
+  border: 1px solid var(--ink);
+  color: var(--ink);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .02em;
+  transition: .2s ease;
+}
+.btn.primary { background: var(--ink); border-color: var(--ink); color: #fff; }
+.btn:hover { transform: translateY(-3px); border-color: var(--accent); }
+.btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+
+.hero-portrait {
+  width: 100%;
+  max-width: 270px;
+  aspect-ratio: 4 / 5;
+  justify-self: center;
+  overflow: hidden;
+  border: 1px solid #d7d7d1;
+  padding: 8px;
+  background: linear-gradient(145deg, #fff, #e8e8e2);
+  box-shadow: 16px 16px 0 var(--accent-soft);
+}
+.hero-portrait img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center top;
+}
+.hero-side {
+  border-left: 2px solid var(--accent);
+  padding: 10px 0 10px 25px;
+}
+.side-label {
+  font: 10px "DM Mono", monospace;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  margin-bottom: 17px;
+}
+.side-text {
+  font: 600 18px/1.8 Manrope, sans-serif;
+  letter-spacing: -.04em;
+}
+.availability {
+  margin-top: 23px;
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  font-size: 11px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.dot {
+  flex: 0 0 7px;
+  height: 7px;
+  width: 7px;
+  margin-top: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.marquee {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 17px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: #777c7d;
+  font: 10px "DM Mono", monospace;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  text-align: center;
+  background: #fff;
+}
+.marquee span { padding: 0 22px; }
+.marquee b { color: var(--accent); font-weight: 400; }
+
+section { padding: 88px 0; }
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 25px;
+  margin-bottom: 34px;
+}
+.section-number {
+  font: 10px "DM Mono", monospace;
+  color: var(--accent);
+  letter-spacing: .12em;
+  margin-bottom: 14px;
+}
+h2 {
+  font: 800 clamp(34px, 4.5vw, 56px)/1.03 Manrope, sans-serif;
+  letter-spacing: -.065em;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+.section-intro {
+  max-width: 330px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+#projetos {
+  background: #eeefeb;
+  color: var(--ink);
+}
+#projetos .section-number { color: var(--accent); }
+#projetos h2 { color: var(--ink); }
+#projetos .section-intro { color: var(--muted); }
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.project {
+  background: #fff;
+  border: 1px solid #dedfda;
+  min-height: 430px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 38px #1b1d1b12;
+}
+.project:nth-child(2) { background: #faf9f6; }
+.project:nth-child(3) { background: #f8f8f8; }
+.project:nth-child(4) { background: #f2eee9; }
+.project.wide { grid-column: 1 / -1; min-height: 490px; }
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+.tag {
+  font-size: 9px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  border: 1px solid #dfc5ae;
+  padding: 7px 9px;
+  color: #87542f;
+  background: #fbf5ef;
+}
+.project-index { font: 11px "DM Mono", monospace; color: #858783; }
+.art {
+  position: absolute;
+  inset: 70px 22px 105px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.project-image { overflow: hidden; padding: 12px; }
+.project-image.identity-preview { padding: 0; }
+.project-image.identity-preview img { object-fit: cover; }
+.project-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform .35s ease;
+}
+.project:hover .project-image img { transform: scale(1.035); }
+.project-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 12px;
+}
+.project-bottom h3 {
+  font: 700 22px Manrope, sans-serif;
+  letter-spacing: -.05em;
+  color: var(--ink);
+  margin: 0 0 5px;
+}
+.project-bottom p { font-size: 11px; color: var(--muted); margin: 0; }
+.project-file {
+  display: inline-block;
+  margin-top: 12px;
+  color: #9a592b;
+  font: 10px "DM Mono", monospace;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 4px;
+}
+.project-file:hover { color: #5f3518; }
+
+.project-image img { object-fit: cover; }
+.project-image.identity-preview img { object-fit: cover; }
+.project-image[href] { display: block; }
+
+
+#habilidades { background: var(--paper); }
+.skills {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  background: var(--surface);
+}
+.skill-group {
+  padding: 25px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  min-height: 205px;
+}
+.skill-group h3 {
+  font: 600 17px Manrope, sans-serif;
+  letter-spacing: -.04em;
+  margin: 0 0 20px;
+}
+.skill-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.skill {
+  border: 1px solid #dedfd9;
+  padding: 9px 11px;
+  font-size: 11px;
+  color: #50565a;
+  background: #fafaf8;
+}
+.skill.featured {
+  border-color: #d5a77f;
+  color: #965b2d;
+  background: #fbf2e9;
+}
+
+#sobre {
+  background: #fff;
+  border-top: 1px solid var(--line);
+}
+.about {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 70px;
+  align-items: start;
+  border-top: 1px solid var(--line);
+  padding-top: 42px;
+}
+.about-big {
+  font: 700 clamp(30px, 4vw, 48px)/1.12 Manrope, sans-serif;
+  letter-spacing: -.065em;
+}
+.about-copy {
+  font-size: 14px;
+  line-height: 1.9;
+  color: var(--muted);
+  max-width: 600px;
+}
+.about-copy p { margin-bottom: 16px; }
+
+.contact {
+  background: #17191b;
+  color: #fff;
+  padding: 76px 0;
+}
+.contact .eyebrow { color: #f0b982; }
+.contact .eyebrow:before { background: var(--accent); }
+.contact h2 {
+  font-size: clamp(42px, 6vw, 72px);
+  max-width: 760px;
+  margin: 22px 0 32px;
+  color: #fff;
+}
+.contact-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  border-top: 1px solid #414448;
+  padding-top: 22px;
+}
+.contact-row p { color: #c4c6c5; font-size: 13px; margin: 0; }
+.contact .btn { border-color: #e5e5e2; color: #fff; }
+.contact .btn:hover { background: var(--accent); border-color: var(--accent); color: #17191b; }
+
+footer {
+  padding: 22px 0;
+  color: #777c7d;
+  font: 9px "DM Mono", monospace;
+  letter-spacing: .05em;
+  border-top: 1px solid #dedfda;
+  background: var(--paper);
+}
+footer .wrap { display: flex; justify-content: space-between; gap: 15px; }
+
+@media (max-width: 900px) {
+  .hero { grid-template-columns: 1fr .7fr; }
+  .hero-side {
+    grid-column: 1 / -1;
+    border-left: 0;
+    border-top: 2px solid var(--accent);
+    padding: 20px 0 0;
+  }
+  .side-text br { display: none; }
+}
+@media (max-width: 760px) {
+  .wrap { width: min(100% - 36px, 560px); }
+  header { height: 68px; }
+  .navlinks { gap: 13px; }
+  .navlinks a:not(.contact-link) { display: none; }
+  .hero { padding: 65px 0 55px; grid-template-columns: 1fr; gap: 28px; min-height: 0; }
+  h1 { font-size: clamp(52px, 13vw, 78px); }
+  .hero-portrait { width: min(75%, 260px); grid-row: 2; }
+  .hero-side { grid-column: auto; }
+  .side-text { max-width: 420px; font-size: 17px; }
+  section { padding: 62px 0; }
+  .section-head { display: block; }
+  .section-intro { margin-top: 16px; }
+  .projects { grid-template-columns: 1fr; }
+  .project, .project.wide { grid-column: auto; min-height: 420px; }
+  .project.wide { min-height: 460px; }
+  .skills { grid-template-columns: 1fr; }
+  .skill-group { min-height: auto; padding: 22px; }
+  .about { grid-template-columns: 1fr; gap: 22px; }
+  .contact { padding: 58px 0; }
+  .contact-row { align-items: flex-start; flex-direction: column; }
+  footer .wrap { flex-direction: column; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; }
+}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#" aria-label="Paulo Victor — início">PV<span>.</span></a>
+      <nav class="navlinks" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#sobre">Sobre</a>
+        <a class="contact-link" href="#contato">Contato ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div class="hero-content">
+        <div class="eyebrow">Portfólio independente · 2026</div>
+        <h1>PAULO<br>VICTOR<span>.</span></h1>
+        <p class="hero-copy">
+          Design que transforma ideias em experiências.
+          Exploro o encontro entre design visual, interfaces digitais
+          e criação para web — unindo sensibilidade estética e tecnologia.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">Explorar projetos <span>↘</span></a>
+          <a class="btn" href="#sobre">Conhecer meu trabalho <span>↗</span></a>
+        </div>
+      </div>
+
+      <div class="hero-portrait">
+        <img src="assets/foto-paulo.jpg" alt="Paulo Victor">
+      </div>
+
+      <aside class="hero-side">
+        <div class="side-label">Áreas de atuação</div>
+        <div class="side-text">
+          Design gráfico<br>
+          UI & interfaces<br>
+          Criação de sites<br>
+          Tecnologia aplicada
+        </div>
+        <div class="availability">
+          <span class="dot"></span>
+          Aberto a aprender e criar novas possibilidades
+        </div>
+      </aside>
+    </div>
+
+    <div class="marquee">
+      <span>DESIGN VISUAL</span><b>✳</b>
+      <span>INTERFACES DIGITAIS</span><b>✳</b>
+      <span>WEB DESIGN</span><b>✳</b>
+      <span>TECNOLOGIA CRIATIVA</span><b>✳</b>
+      <span>DESIGN VISUAL</span>
+    </div>
+
+    <section id="projetos">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-number">01 / PORTFÓLIO</div>
+            <h2>Projetos em destaque.</h2>
+          </div>
+          <p class="section-intro">Uma seleção de trabalhos que reúne criação visual, identidade, interfaces e soluções digitais.</p>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <div class="project-top">
+              <span class="tag">Identidade visual</span>
+              <span class="project-index">01</span>
+            </div>
+            <div class="art project-image identity-preview">
+              <img src="assets/identidade-visual.jpg" alt="Projeto de identidade visual">
+            </div>
+            <div class="project-bottom">
+              <div>
+                <h3>Identidade visual</h3>
+                <p>Marcas, conceitos e sistemas visuais.</p>
+                <a class="project-file" href="assets/identidade-visual.pdf" target="_blank" rel="noopener noreferrer">Ver projeto completo ↗</a>
+              </div>
+            </div>
+          </article>
+
+
+
+          <article class="project">
+            <div class="project-top">
+              <span class="tag">Design visual</span>
+              <span class="project-index">02</span>
+            </div>
+            <a class="art project-image" href="design-visual.html" aria-label="Abrir galeria de Design Visual">
+              <img src="assets/design-visual/moveis-elegantes.webp" alt="Arte de divulgação de móveis elegantes">
+            </a>
+            <div class="project-bottom">
+              <div>
+                <h3>Design Visual</h3>
+                <p>Peças gráficas, campanhas e composições visuais.</p>
+                <a class="project-file" href="design-visual.html">Explorar galeria ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-top">
+              <span class="tag">Web design</span>
+              <span class="project-index">03</span>
+            </div>
+            <div class="art project-image">
+              <img src="assets/web-design.jpg" alt="Projeto de web design">
+            </div>
+            <div class="project-bottom">
+              <div>
+                <h3>Web design</h3>
+                <p>Sites, interfaces e experiências digitais.</p>
+                <a class="project-file" href="assets/web-design.pdf" target="_blank" rel="noopener noreferrer">Ver projeto completo ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project wide">
+            <div class="project-top">
+              <span class="tag">Produto digital · Projeto autoral</span>
+              <span class="project-index">04</span>
+            </div>
+            <div class="art project-image">
+              <img src="assets/fluxo.jpg" alt="Interface do projeto Fluxo">
+            </div>
+            <div class="project-bottom">
+              <div>
+                <h3>Fluxo — Gestão financeira</h3>
+                <p>Interface, experiência do usuário e aplicação web.</p>
+                <a class="project-file" href="assets/fluxo.pdf" target="_blank" rel="noopener noreferrer">Conhecer o projeto completo ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-number">02 / HABILIDADES</div>
+            <h2>O que eu desenvolvo.</h2>
+          </div>
+          <p class="section-intro">Competências e áreas que fazem parte do meu processo criativo e de desenvolvimento.</p>
+        </div>
+
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Design visual</h3>
+            <div class="skill-list">
+              <span class="skill featured">Design gráfico</span>
+              <span class="skill">Identidade visual</span>
+              <span class="skill">Composição</span>
+              <span class="skill">Direção visual</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Digital & interfaces</h3>
+            <div class="skill-list">
+              <span class="skill featured">Web design</span>
+              <span class="skill">UI</span>
+              <span class="skill">Experiência digital</span>
+              <span class="skill">Prototipação</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3>Tecnologia</h3>
+            <div class="skill-list">
+              <span class="skill featured">HTML</span>
+              <span class="skill">CSS</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">Desenvolvimento web</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap">
+        <div class="section-number">03 / SOBRE</div>
+        <div class="about">
+          <div class="about-big">Criatividade com curiosidade por tecnologia.</div>
+          <div class="about-copy">
+            <p>Sou Paulo Victor e tenho interesse em desenvolver soluções que aproximem comunicação visual e tecnologia. Minha trajetória passa pelo design gráfico, pela criação de interfaces e pela construção de experiências para web.</p>
+            <p>Gosto de explorar ferramentas, aprender novos processos e transformar referências e ideias em projetos funcionais, claros e visualmente consistentes.</p>
+            <p>Este portfólio reúne uma seleção do que venho criando e aprendendo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <div class="eyebrow">04 / CONTATO</div>
+        <h2>Tem uma ideia? Vamos tirar do papel.</h2>
+        <div class="contact-row">
+          <p>Estou disponível para conversar sobre projetos, ideias e oportunidades.</p>
+          <a class="btn" href="mailto:SEUEMAIL@EXEMPLO.COM">Entrar em contato ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 PAULO VICTOR — DESIGN & DIGITAL</span>
+      <span>FEITO COM INTENÇÃO. EM CONSTANTE EVOLUÇÃO.</span>
+    </div>
+  </footer>
+</body>
+</html>

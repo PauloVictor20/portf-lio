@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Galeria de Design Visual — Paulo Victor.">
+  <meta name="theme-color" content="#f6f6f3">
+  <title>Design Visual — Paulo Victor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f6f6f3;--surface:#fff;--ink:#17191b;--muted:#686d70;--line:#dedfda;--accent:#bd7138;--soft:#eeefeb}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    header{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;background:rgba(246,246,243,.95)}
+    .nav{display:flex;justify-content:space-between;align-items:center}
+    .brand{font:800 23px Manrope,sans-serif;letter-spacing:-1.5px}
+    .brand span{color:var(--accent)}
+    .back{font:10px "DM Mono",monospace;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);padding:11px 15px}
+    .back:hover{background:var(--ink);color:#fff}
+    main{padding:78px 0 90px}
+    .eyebrow,.number{font:10px "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+    h1{font:800 clamp(42px,7vw,76px)/.98 Manrope,sans-serif;letter-spacing:-.07em;margin:22px 0 18px;text-transform:uppercase}
+    .intro{max-width:580px;color:var(--muted);font-size:15px;line-height:1.8;margin-bottom:42px}
+    .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+    .item{background:#fff;border:1px solid var(--line);overflow:hidden;transition:transform .25s,box-shadow .25s}
+    .item:hover{transform:translateY(-4px);box-shadow:0 16px 34px #1b1d1b12}
+    .item button{display:block;width:100%;padding:0;border:0;background:#eeefeb;cursor:zoom-in;overflow:hidden}
+    .item img{display:block;width:100%;height:auto;transition:transform .35s}
+    .item:hover img{transform:scale(1.018)}
+    .caption{padding:17px 19px 19px;display:flex;justify-content:space-between;gap:12px;align-items:center}
+    .caption h2{font:700 16px Manrope,sans-serif;letter-spacing:-.03em;margin:0}
+    .caption span{font:10px "DM Mono",monospace;color:var(--muted)}
+    .lightbox{position:fixed;inset:0;background:rgba(15,16,17,.92);display:none;align-items:center;justify-content:center;padding:28px;z-index:10}
+    .lightbox.open{display:flex}
+    .lightbox img{max-width:min(100%,1100px);max-height:calc(100vh - 56px);object-fit:contain;box-shadow:0 15px 50px #0006}
+    .close{position:absolute;top:18px;right:22px;color:white;background:transparent;border:1px solid #ffffff88;padding:10px 14px;font:11px "DM Mono",monospace;cursor:pointer}
+    footer{border-top:1px solid var(--line);padding:22px 0;color:#777c7d;font:9px "DM Mono",monospace;letter-spacing:.05em}
+    @media(max-width:700px){.wrap{width:calc(100% - 36px)}main{padding:55px 0 65px}.gallery{grid-template-columns:1fr;gap:16px}.caption{padding:14px 15px}.intro{font-size:14px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap nav"><a class="brand" href="index.html">PV<span>.</span></a><a class="back" href="index.html">← Voltar ao portfólio</a></div></header>
+  <main class="wrap">
+    <div class="eyebrow">Portfólio · Seleção de trabalhos</div>
+    <h1>Design Visual<span style="color:var(--accent)">.</span></h1>
+    <p class="intro">Uma seleção de peças gráficas, campanhas e composições visuais. Clique em qualquer trabalho para visualizar a imagem em tamanho ampliado.</p>
+    <div class="gallery">
+      <article class="item"><button type="button" data-image="assets/design-visual/moveis-elegantes.webp" aria-label="Ampliar arte Móveis elegantes"><img src="assets/design-visual/moveis-elegantes.webp" alt="Arte promocional de móveis elegantes"></button><div class="caption"><h2>Móveis elegantes</h2><span>01 / DESIGN</span></div></article>
+      <article class="item"><button type="button" data-image="assets/design-visual/qualidade-conforto-inovacao.webp" aria-label="Ampliar arte Qualidade, conforto e inovação"><img src="assets/design-visual/qualidade-conforto-inovacao.webp" alt="Arte sobre qualidade, conforto e inovação"></button><div class="caption"><h2>Qualidade, conforto e inovação</h2><span>02 / DESIGN</span></div></article>
+      <article class="item"><button type="button" data-image="assets/design-visual/5k-seguidores.webp" aria-label="Ampliar arte 5 mil seguidores"><img src="assets/design-visual/5k-seguidores.webp" alt="Arte comemorativa de 5 mil seguidores"></button><div class="caption"><h2>5 mil seguidores</h2><span>03 / DESIGN</span></div></article>
+      <article class="item"><button type="button" data-image="assets/design-visual/novembro-azul.webp" aria-label="Ampliar arte Novembro Azul"><img src="assets/design-visual/novembro-azul.webp" alt="Arte de campanha Novembro Azul"></button><div class="caption"><h2>Novembro Azul</h2><span>04 / DESIGN</span></div></article>
+      <article class="item"><button type="button" data-image="assets/design-visual/novo-axxis-hummer.webp" aria-label="Ampliar arte Novo Axxis Hummer"><img src="assets/design-visual/novo-axxis-hummer.webp" alt="Arte de divulgação do capacete Axxis Hummer"></button><div class="caption"><h2>Novo Axxis Hummer</h2><span>05 / DESIGN</span></div></article>
+      <article class="item"><button type="button" data-image="assets/design-visual/kit-cilindro-wgk.webp" aria-label="Ampliar arte Kit cilindro WGK"><img src="assets/design-visual/kit-cilindro-wgk.webp" alt="Arte de divulgação do kit cilindro WGK"></button><div class="caption"><h2>Kit cilindro WGK</h2><span>06 / DESIGN</span></div></article>
+    </div>
+  </main>
+  <footer><div class="wrap">© 2026 PAULO VICTOR — DESIGN & DIGITAL</div></footer>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada"><button class="close" type="button" id="close">Fechar ✕</button><img id="lightbox-image" src="" alt="Arte ampliada"></div>
+  <script>
+    const lightbox=document.getElementById('lightbox');
+    const preview=document.getElementById('lightbox-image');
+    document.querySelectorAll('[data-image]').forEach(button=>button.addEventListener('click',()=>{
+      preview.src=button.dataset.image; preview.alt=button.querySelector('img').alt; lightbox.classList.add('open'); document.body.style.overflow='hidden';
+    }));
+    function closeLightbox(){lightbox.classList.remove('open');preview.src='';document.body.style.overflow='';}
+    document.getElementById('close').addEventListener('click',closeLightbox);
+    lightbox.addEventListener('click',event=>{if(event.target===lightbox)closeLightbox();});
+    document.addEventListener('keydown',event=>{if(event.key==='Escape')closeLightbox();});
+  </script>
+</body>
+</html>
