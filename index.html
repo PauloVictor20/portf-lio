@@ -233,20 +233,18 @@ h2 {
 
 .projects {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
 }
+
 .project {
-  background: #fff;
-  border: 1px solid #dedfda;
-  min-height: 430px;
-  position: relative;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 22px;
-  transition: transform .25s ease, box-shadow .25s ease;
+  min-height: 380px;
+}
+
+.project.wide {
+  grid-column: auto;
+  grid-row: auto;
+  min-height: 380px;
 }
 .project:hover {
   transform: translateY(-5px);
