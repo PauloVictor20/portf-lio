@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfólio de Paulo Victor — design gráfico, interfaces e experiências digitais." />
+  <title>Paulo Victor — Design & Digital</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f7f7f4;--ink:#191d1a;--muted:#747b75;--line:#dedfd9;--green:#168653;--white:#fff}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    .mono,.eyebrow,.nav a,.project-meta,.tag,.footer-note{font-family:"DM Mono",monospace}
+    header{height:78px;display:flex;align-items:center;border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between}
+    .brand{font:800 21px Manrope,sans-serif;letter-spacing:-1.2px}
+    .brand span{color:var(--green)}
+    .navlinks{display:flex;gap:28px;align-items:center}
+    .nav a{font-size:11px;letter-spacing:.04em;color:#555e57;text-transform:uppercase}
+    .nav a:hover{color:var(--green)}
+    .nav .contact-link{border:1px solid var(--ink);padding:11px 15px;border-radius:3px;color:var(--ink)}
+    .hero{padding:104px 0 78px;display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:end}
+    .eyebrow{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--green);display:flex;gap:10px;align-items:center}
+    .eyebrow:before{content:"";width:24px;height:1px;background:var(--green)}
+    h1,h2,h3,p{margin-top:0}
+    h1{font:600 clamp(48px,7.2vw,94px)/.99 Manrope,sans-serif;letter-spacing:-.075em;margin:26px 0 25px;max-width:790px}
+    h1 em{font-style:normal;color:var(--green)}
+    .hero-copy{font-size:17px;line-height:1.65;color:#626a63;max-width:430px;margin-bottom:28px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:18px;padding:14px 17px;border:1px solid var(--ink);font-size:12px;font-weight:700;border-radius:3px}
+    .btn.primary{background:var(--ink);color:white}
+    .btn:hover{transform:translateY(-2px);transition:.2s}
+    .hero-side{border-left:1px solid var(--line);padding:8px 0 8px 28px}
+    .side-label{font:11px "DM Mono",monospace;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:15px}
+    .side-text{font:500 19px/1.45 Manrope,sans-serif;letter-spacing:-.04em;max-width:270px}
+    .availability{margin-top:28px;display:flex;align-items:center;gap:9px;font-size:12px;color:#687069}
+    .dot{height:7px;width:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 4px #1686531b}
+    .marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:17px 0;overflow:hidden;white-space:nowrap;color:#747b75;font:10px "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase}
+    .marquee span{padding:0 22px}.marquee b{color:var(--green);font-weight:400}
+    section{padding:92px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:35px}
+    .section-number{font:11px "DM Mono",monospace;color:var(--green);margin-bottom:14px}
+    h2{font:600 clamp(34px,4.5vw,55px)/1.05 Manrope,sans-serif;letter-spacing:-.065em;margin-bottom:0}
+    .section-intro{max-width:330px;color:var(--muted);font-size:14px;line-height:1.6;margin:0}
+    .projects{display:grid;grid-template-columns:1.15fr .85fr;gap:18px}
+    .project{background:#eceee8;border:1px solid var(--line);min-height:350px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;padding:24px}
+    .project:nth-child(2){background:#e9eee9}
+    .project:nth-child(3){background:#eeeae5}
+    .project:nth-child(4){background:#e8e9ed}
+    .project.wide{grid-row:span 2;min-height:718px}
+    .project-top{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:1}
+    .tag{font-size:9px;letter-spacing:.08em;text-transform:uppercase;border:1px solid #aeb5ac;padding:7px 9px;border-radius:2px;color:#586158}
+    .project-index{font:11px "DM Mono",monospace;color:#70786f}
+    .art{position:absolute;inset:75px 22px 95px;display:flex;align-items:center;justify-content:center}
+    .flow-art{background:#15241d;border-radius:12px;inset:82px 34px 110px;box-shadow:0 25px 60px #18251c22;padding:24px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}
+    .flow-brand{font:800 28px Manrope;letter-spacing:-1.8px}.flow-brand span{color:#59d49a}
+    .flow-sub{font:10px "DM Mono",monospace;color:#9eb5a7;letter-spacing:.12em}
+    .flow-panel{background:#20372b;border:1px solid #355441;border-radius:8px;padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .flow-stat{background:#294333;padding:13px;border-radius:5px}.flow-stat small{display:block;color:#a8b9ad;font:9px "DM Mono",monospace}.flow-stat strong{font:600 20px Manrope;color:#fff}
+    .poster-art{inset:82px 22px 100px;display:grid;place-items:center}
+    .poster{width:70%;height:90%;background:#d5ed68;display:flex;flex-direction:column;justify-content:space-between;padding:18px;transform:rotate(-5deg);box-shadow:0 18px 35px #00000016}
+    .poster small{font:9px "DM Mono";text-transform:uppercase}.poster strong{font:800 clamp(30px,4vw,55px)/.86 Manrope;letter-spacing:-.09em}
+    .type-art{inset:78px 25px 100px;display:flex;align-items:center;justify-content:center}
+    .type-sample{font:800 clamp(52px,7vw,88px)/.82 Manrope;letter-spacing:-.1em;color:#222;transform:rotate(-7deg)}
+    .type-sample span{color:var(--green)}
+    .web-art{inset:80px 22px 100px;display:grid;place-items:center}
+    .web-window{width:92%;background:#fff;border:1px solid #d5d9d2;box-shadow:0 15px 30px #00000010;border-radius:6px;overflow:hidden}
+    .windowbar{height:18px;background:#f2f3f0;border-bottom:1px solid #e2e4df;display:flex;gap:4px;align-items:center;padding-left:8px}
+    .windowbar i{width:5px;height:5px;border-radius:50%;background:#b9c0b7}
+    .web-content{padding:18px}.web-content small{font:8px "DM Mono";color:var(--green)}.web-content strong{display:block;font:700 24px/1 Manrope;letter-spacing:-.06em;margin:10px 0}.web-content p{font-size:8px;color:#788078;max-width:150px}
+    .project-bottom{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:end;gap:12px}
+    .project-bottom h3{font:600 23px Manrope;letter-spacing:-.05em;margin:0 0 5px}
+    .project-bottom p{font-size:11px;color:#687068;margin:0}
+    .arrow{font-size:20px;color:var(--green)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+    .skill-group{padding:25px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:210px}
+    .skill-group h3{font:600 17px Manrope;letter-spacing:-.04em;margin:0 0 20px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{border:1px solid #d5d9d2;padding:9px 11px;border-radius:2px;font-size:11px;color:#505950;background:#fbfbf9}
+    .skill.featured{border-color:#a6cdb5;color:#116b43;background:#eef6f0}
+    .about{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start;border-top:1px solid var(--line)}
+    .about-big{font:600 clamp(30px,4vw,48px)/1.1 Manrope;letter-spacing:-.065em}
+    .about-copy{font-size:15px;line-height:1.8;color:#626a63;max-width:600px}
+    .about-copy p{margin-bottom:16px}
+    .contact{background:#19211c;color:#f7f7f4;padding:70px 0}
+    .contact .eyebrow{color:#8bd4aa}.contact .eyebrow:before{background:#8bd4aa}
+    .contact h2{font-size:clamp(42px,6vw,72px);max-width:750px;margin:22px 0 30px}
+    .contact-row{display:flex;justify-content:space-between;align-items:center;gap:25px;border-top:1px solid #465048;padding-top:22px}
+    .contact-row p{color:#b8c1b9;font-size:13px;margin:0}
+    .contact .btn{border-color:#e4e9e3;color:#fff}
+    footer{padding:22px 0;color:#7c847d;font:10px "DM Mono",monospace}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 36px,560px)}header{height:68px}.navlinks{gap:13px}.navlinks a:not(.contact-link){display:none}
+      .hero{padding:75px 0 55px;grid-template-columns:1fr;gap:35px}h1{font-size:clamp(48px,13vw,76px)}
+      .hero-side{border-left:0;border-top:1px solid var(--line);padding:20px 0 0}.side-text{max-width:420px}
+      section{padding:65px 0}.section-head{display:block}.section-intro{margin-top:17px}
+      .projects{grid-template-columns:1fr}.project,.project.wide{min-height:430px;grid-row:auto}.project.wide{min-height:500px}
+      .skills{grid-template-columns:1fr}.skill-group{min-height:auto;padding:22px}
+      .about{grid-template-columns:1fr;gap:22px}.contact{padding:58px 0}.contact-row{align-items:flex-start;flex-direction:column}
+      footer .wrap{flex-direction:column}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#">PV<span>.</span></a>
+      <nav class="navlinks" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a><a href="#habilidades">Habilidades</a><a href="#sobre">Sobre</a>
+        <a class="contact-link" href="#contato">Contato ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">Portfólio independente · 2026</div>
+        <h1>Design que transforma <em>ideias</em> em experiências.</h1>
+        <p class="hero-copy">Sou Paulo Victor. Exploro o encontro entre design visual, interfaces digitais e criação para web — unindo sensibilidade estética e tecnologia.</p>
+        <div class="actions">
+          <a class="btn primary" href="#projetos">Explorar projetos <span>↘</span></a>
+          <a class="btn" href="#sobre">Conhecer meu trabalho <span>↗</span></a>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <div class="side-label">Áreas de atuação</div>
+        <div class="side-text">Design gráfico<br>UI & interfaces<br>Criação de sites<br>Tecnologia aplicada</div>
+        <div class="availability"><span class="dot"></span> Aberto a aprender e criar novas possibilidades</div>
+      </aside>
+    </div>
+
+    <div class="marquee"><span>DESIGN VISUAL</span><b>✳</b><span>INTERFACES DIGITAIS</span><b>✳</b><span>WEB DESIGN</span><b>✳</b><span>TECNOLOGIA CRIATIVA</span><b>✳</b><span>DESIGN VISUAL</span></div>
+
+    <section id="projetos">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-number">01 / TRABALHOS</div><h2>Projetos em destaque<span style="color:var(--green)">.</span></h2></div>
+          <p class="section-intro">Uma seleção de projetos e experimentos que mostram diferentes lados do meu processo criativo.</p>
+        </div>
+        <div class="projects">
+          <article class="project wide">
+            <div class="project-top"><span class="tag">Produto digital · Projeto autoral</span><span class="project-index">01 — 04</span></div>
+            <div class="art flow-art">
+              <div><div class="flow-brand">fluxo<span>.</span></div><div class="flow-sub">ORGANIZAÇÃO FINANCEIRA</div></div>
+              <div class="flow-panel">
+                <div class="flow-stat"><small>RECEITAS</small><strong>R$ 4.250</strong></div>
+                <div class="flow-stat"><small>DESPESAS</small><strong>R$ 2.180</strong></div>
+                <div class="flow-stat"><small>SALDO</small><strong>R$ 2.070</strong></div>
+                <div class="flow-stat"><small>CONTROLE</small><strong>+ claro</strong></div>
+              </div>
+              <div class="flow-sub">INTERFACE · DESENVOLVIMENTO · DADOS</div>
+            </div>
+            <div class="project-bottom"><div><h3>Fluxo — Gestão financeira</h3><p>Interface e aplicação web em desenvolvimento.</p></div><span class="arrow">↗</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">Design gráfico</span><span class="project-index">02 — 04</span></div>
+            <div class="art poster-art"><div class="poster"><small>ESTUDO VISUAL / 2026</small><strong>FORMA<br>É IDEIA.</strong><small>COMPOSIÇÃO · TIPO · COR</small></div></div>
+            <div class="project-bottom"><div><h3>Composição visual</h3><p>Área para inserir uma arte autoral.</p></div><span class="arrow">↗</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">Tipografia & layout</span><span class="project-index">03 — 04</span></div>
+            <div class="art type-art"><div class="type-sample">IDEIAS<span>.</span><br>VISUAIS</div></div>
+            <div class="project-bottom"><div><h3>Explorações gráficas</h3><p>Área para inserir peças e estudos.</p></div><span class="arrow">↗</span></div>
+          </article>
+          <article class="project">
+            <div class="project-top"><span class="tag">Web design</span><span class="project-index">04 — 04</span></div>
+            <div class="art web-art"><div class="web-window"><div class="windowbar"><i></i><i></i><i></i></div><div class="web-content"><small>EXPERIÊNCIA DIGITAL</small><strong>Uma boa ideia merece uma boa presença.</strong><p>Layout, hierarquia e conteúdo trabalhando juntos.</p></div></div></div>
+            <div class="project-bottom"><div><h3>Experiências para web</h3><p>Área para inserir sites e landing pages.</p></div><span class="arrow">↗</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades">
+      <div class="wrap">
+        <div class="section-head">
+          <div><div class="section-number">02 / FERRAMENTAS</div><h2>Meu kit criativo<span style="color:var(--green)">.</span></h2></div>
+          <p class="section-intro">Ferramentas que utilizo para criar, estruturar e colocar projetos digitais no mundo.</p>
+        </div>
+        <div class="skills">
+          <div class="skill-group"><h3>Design & criação gráfica</h3><div class="skill-list"><span class="skill featured">Figma</span><span class="skill">CorelDRAW</span><span class="skill">Adobe Photoshop</span><span class="skill">Canva</span></div></div>
+          <div class="skill-group"><h3>Sites & publicação</h3><div class="skill-list"><span class="skill featured">Framer</span><span class="skill">WordPress</span><span class="skill">Vercel</span></div></div>
+          <div class="skill-group"><h3>Tecnologia complementar</h3><div class="skill-list"><span class="skill">Inteligência artificial</span><span class="skill">Supabase</span><span class="skill">Banco de dados</span><span class="skill">Integrações digitais</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre">
+      <div class="wrap about">
+        <div><div class="section-number">03 / SOBRE</div><div class="about-big">Criatividade com curiosidade por tecnologia.</div></div>
+        <div class="about-copy">
+          <p>Sou Paulo Victor e tenho interesse em desenvolver soluções que aproximem comunicação visual e tecnologia. Minha trajetória passa pelo design gráfico, pela criação de interfaces e pela construção de experiências para web.</p>
+          <p>Gosto de explorar ferramentas, aprender novos processos e transformar referências e ideias em projetos funcionais, claros e visualmente consistentes.</p>
+          <p>Este portfólio reúne uma seleção do que venho criando e aprendendo.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato">
+      <div class="wrap">
+        <div class="eyebrow">04 / CONTATO</div>
+        <h2>Tem uma ideia? Vamos tirar do papel.</h2>
+        <div class="contact-row">
+          <p>Estou disponível para conversar sobre projetos, ideias e oportunidades.</p>
+          <a class="btn" href="mailto:SEUEMAIL@EXEMPLO.COM">Entrar em contato ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© 2026 PAULO VICTOR — DESIGN & DIGITAL</span><span>FEITO COM INTENÇÃO. EM CONSTANTE EVOLUÇÃO.</span></div></footer>
+</body>
+</html>
